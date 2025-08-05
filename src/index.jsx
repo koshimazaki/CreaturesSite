@@ -1,7 +1,6 @@
 import { createRoot } from 'react-dom/client'
 import './styles.css'
 import App from './App'
-import { Logo } from '@pmndrs/branding'
 // import { Svg } from '@react-three/drei'
 import logoUrl from './logo.svg'
 
