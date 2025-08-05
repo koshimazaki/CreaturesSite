@@ -16,5 +16,5 @@ There are a few hidden easter eggs—use the `1` and `2` keys to cycle between a
 Added [**RiveUI**](https://github.com/rive-app/rive-react) integration using buttons and Loading screen and dynamic scene changes. 
 Here is super cool [tamplete from Michal Ocilka](https://rive.app/community/files/12307-23404-astralion-ui/) used to integrate with Rive. 
 
-I see this as a living project and will continue adding new features as I explore the **WebGL** and **Three.js** ecosystem.
+This is a living project and will have new features added, as I explore the **WebGL** and **Three.js** ecosystem.
 
